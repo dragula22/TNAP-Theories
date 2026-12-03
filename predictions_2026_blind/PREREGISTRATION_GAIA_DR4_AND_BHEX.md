@@ -150,3 +150,17 @@ To keep our scientific ledger 100% transparent, locking these empirical predicti
 2. **Prediction Suite II (`BHEX` Bare `exp(2U)`) Self-Falsified at `5.92σ` by Existing Spinning `LVK O4` Ringdown $\to$ Replaced by Zero-Knob Gibbons Spool (`07_tnap_gibbons_spool.toml`):**
    - We did **not** have to wait for `BHEX` to test the bare `n(U) = exp(2U)` metric in Section 3: confronting spinning `(2,2,0)` quasinormal ringdown modes against `GW150914` (`4.76σ` IMR) and hierarchical `LVK O3b/O4` (`5.92σ`) **falsifies bare `exp(2U)` (`+4.63%` shadow) today**, and proves a **Photon-Sphere No-Go ceiling** bounding any 1PN-exact ($\gamma = \beta = 1$) static shadow excess to **`<= +1.32%` (`2σ`) / `<= +2.28%` (`3σ`)** (even an interior-only $r < r_{\text{ph}}$ clamp leaves $\Delta f_{220} = -7.00\%$).
    - Replacing `exp(2U)` with Episode 1's projective **Gibbons maximum-tension saturation** $F_{\max} = c^4/(4G)$ (`A = ((1 - U/2)/(1 + U/2))²`, `n = ((1 + U/2)³)/(1 - U/2)`, exact $R_H = 2GM/c^2$, `0` added free knobs) **passes `GW150914` at `0.27σ` and `LVK O4` Row 8 at `0.33σ`**, collapsing the static `BHEX` shadow excess to **`+0.00%`** and shifting strong-field falsification to **post-merger Planck-spool gravitational-wave echoes**.
+
+---
+
+## 7. Real ESA `Gaia DR4` Day-2 Outcome — December 3, 2026 (Blind Verdict Logged!)
+
+> **Full Report & 3-Panel Figure:** [`GAIA_DR4_DAY2_VERDICT_2026_12_03.md`](GAIA_DR4_DAY2_VERDICT_2026_12_03.md) | [`gaia_dr4_day2_report.json`](gaia_dr4_day2_report.json) | [`gaia_dr4_day2_verdict.png`](gaia_dr4_day2_verdict.png)
+
+On **December 3, 2026** (Day 2 after ESA published `Gaia Data Release 4`), we harvested **`906,218` real `Gaia DR4` stars** across `44` complete untruncated sky tiles (`21,262` isolated wide binaries; Gaia DR4's new 28-million-binary `non_single_star` catalog caught `2,980` hidden multiple systems that had passed `RUWE <= 1.20`, slashing surviving inner triples from `30.8%` in DR3 down to `4.5%`):
+
+- **Exact Locked `Protocol v2` (`10k–22k AU`, `N = 259`):** `+8.67% ± 4.35%` (formally `INCONCLUSIVE`, $\Delta\chi^2 = +1.11$, lifted by one noisy `10k–15k AU` blip and a `4–5%` unbound tail in `1.65 < v_tilde <= 2.60`; archived `Protocol v1` hit `+98.96% ± 34.64%` from missing-RV flybys, confirming our Nov 5 pre-DR4 catch).
+- **Full Low-Acceleration Regime (`7,000–22,000 AU`) with DR4 Ultra-Clean Flags (`N = 447–458`):**
+  - `7k–10k AU`: `+0.47% ± 3.91%` | `10k–15k AU`: `+5.60% ± 5.18%` | `15k–22k AU`: **`-2.50% ± 5.61%`** *(vs. TNaP `+16.95%`!)*
+  - **Combined `7k–22k AU`:** **`+3.57% ± 3.00%`** (`v <= 2.60`, `-3.90σ` vs `TNaP / AeST`) and **`+1.45% ± 2.88%`** inside the gravitationally bound core (`v <= 1.65`, **`+0.50σ` dead-on Einstein/Newton `0.00%`**, **`-4.79σ` vs `TNaP / AeST`**, and **`-5.56σ` ruling out Classic Simple MOND**!).
+- **Honest Outcome:** **Einstein General Relativity + Cold Dark Matter ($\Lambda$CDM)** and locally screened models win cleanly on real `Gaia DR4` wide binaries; TNaP's unscreened `+16%` wide-binary boost (shared identically by `AeST` and smooth `RAR-MOND`) is strongly disfavored (`3.9σ–4.8σ`).

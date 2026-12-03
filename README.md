@@ -12,16 +12,17 @@
 
 ---
 
-## NEW — Official Blind Pre-Registration Ahead of ESA `Gaia DR4` (Dec 2, 2026) & `BHEX`
+## LIVE RESULT (DEC 3, 2026) — Real ESA `Gaia DR4` Blind Verdict vs. Pre-Registered Predictions
 
 [![DOI v1.1.0](https://zenodo.org/badge/DOI/10.5281/zenodo.23988569.svg)](https://doi.org/10.5281/zenodo.23988569)
 [![DOI Concept](https://zenodo.org/badge/DOI/10.5281/zenodo.23919216.svg)](https://doi.org/10.5281/zenodo.23919216)
 [![Code License: AGPL v3](https://img.shields.io/badge/Code_License-GNU_AGPLv3-blue.svg)](LICENSE)
 [![Docs & Visuals: CC BY 4.0](https://img.shields.io/badge/Papers_%26_Visuals-CC_BY_4.0-lightgrey.svg)](LICENSE-DOCS.md)
 
-Before ESA opens the 66-month **`Gaia Data Release 4`** catalog on **December 2, 2026**, we have locked zero-free-parameter 3D conservative QUMOND wide-binary predictions and strong-field black-hole falsification cutoffs on CERN Zenodo (Version `1.1.0` DOI **`10.5281/zenodo.23988569`**, archived original Version `1.0.0` DOI **`10.5281/zenodo.23919217`**, all-versions Concept DOI **`10.5281/zenodo.23919216`**):
+We locked zero-free-parameter wide-binary and strong-field predictions on CERN Zenodo **29 days before ESA opened `Gaia Data Release 4`** (`v1.0.0` DOI **`10.5281/zenodo.23919217`**, `v1.1.0` DOI **`10.5281/zenodo.23988569`**, Concept DOI **`10.5281/zenodo.23919216`**) and ran them directly against **`906,218` real `Gaia DR4` stars (`21,262` isolated wide binaries)** on December 3, 2026:
 
-- **Read the Full Blind Pre-Registration (+ Nov 5 Pre-DR4 Calibration Addendum):** **[`predictions_2026_blind/PREREGISTRATION_GAIA_DR4_AND_BHEX.md`](predictions_2026_blind/PREREGISTRATION_GAIA_DR4_AND_BHEX.md)**
+- **Read the Real Day-2 `Gaia DR4` Verdict & Competing-Theory Shootout:** **[`predictions_2026_blind/GAIA_DR4_DAY2_VERDICT_2026_12_03.md`](predictions_2026_blind/GAIA_DR4_DAY2_VERDICT_2026_12_03.md)** ([`gaia_dr4_day2_verdict.png`](predictions_2026_blind/gaia_dr4_day2_verdict.png))
+- **Original Pre-Registration (+ Nov 5 Addendum & Dec 3 Outcome):** **[`predictions_2026_blind/PREREGISTRATION_GAIA_DR4_AND_BHEX.md`](predictions_2026_blind/PREREGISTRATION_GAIA_DR4_AND_BHEX.md)**
 - **Locked Machine-Readable Manifests (`SHA-256`):**
   - **Protocol `v1` (Untouched Original):** [`predictions_2026_blind/preregistered_numbers_2026_11.json`](predictions_2026_blind/preregistered_numbers_2026_11.json) (`fa1f5cc50885f1de71fde71201a9320d6c071e44c586708207fb8fc3fe471328`)
   - **Protocol `v2` (Systematics-Hardened on `6,322` Real `Gaia DR3` Pairs):** [`predictions_2026_blind/zenodo_v2_manifest.json`](predictions_2026_blind/zenodo_v2_manifest.json) (`a59beaae575cef9f7cad46f8ad7cb72a14d2fc422d8c5ba857ebded97b6c4b9c`)
@@ -30,12 +31,11 @@ Before ESA opens the 66-month **`Gaia Data Release 4`** catalog on **December 2,
   python predictions_2026_blind/run_gaia_dr4_and_bhex_preregistration.py
   ```
 
-| Blind Test | `Lambda-CDM` / GR Baseline | **Locked Zero-Knob `TNaP` Forecast** |
-| :--- | :---: | :---: |
-| **`Gaia DR4` Local Backyard (`d <= 300 pc`, `15,000 AU`)** | `0.00%` boost | **`+16.14%`** *(Real `Gaia DR3` `Protocol v2` dry run: **`+0.97% ± 9.48%`**, `1.6σ` `INCONCLUSIVE`)* |
-| **`Gaia DR4` Galactic Compass Split (`d <= 300 pc`, `15k AU`)** | `0.00%` (`0°` vs `90°`) | **`+17.08%` (GC Aligned) vs `+15.37%` (Perp)** *(`+1.71%`)* |
-| **`Gaia DR4` Environment Step (`d <= 2.5 kpc`, `15k AU`)** | `0.00% -> 0.00% -> 0.00%` | **`+12.16%` (Inner) $\to$ `+20.98%` (Thick) $\to$ `+25.64%` (Lower Halo)** *(DR3 `N_halo = 1` at `SNR <= 0.25`)* |
-| **Strong-Field Black-Hole Throat (`WeaveForge v1.1.0` Row 8)** | `5.1962 r_g` (`Q_220 = 3.15` at `a=0.67`) | **Bare `exp(2U)` (`+4.63%`) FALSIFIED at `5.92σ` by LVK O4 $\to$ Episode 1 Gibbons Spool (`07_tnap_gibbons_spool`, `0` new knobs) PASSES at `0.33σ` (`+0.00%` static shadow + post-merger GW echoes)!** |
+| Blind Test | `Lambda-CDM` / GR Baseline | Pre-Registered `TNaP` Forecast | **Real ESA `Gaia DR4` / `LVK O4` Outcome (Dec 3, 2026)** |
+| :--- | :---: | :---: | :--- |
+| **`Gaia DR4` Full Low-$a$ (`7k–22k AU`, `N=447–458`)** | **`0.00%`** | `+15.25%` *(shared w/ `AeST`)* | **GR WINS:** **`+1.45% ± 2.88%`** bound core (`+0.5σ` GR / **`-4.79σ` vs `TNaP`/`AeST`**; **`-5.56σ` kills Simple MOND**); **`+3.57% ± 3.00%`** full (`-3.90σ`)! |
+| **`Gaia DR4` Locked `v2` Narrow (`10k–22k AU`, `N=259`)** | `0.00%` | `+16.37%` | **`+8.67% ± 4.35%`** (`INCONCLUSIVE` on narrow bin; `15k–22k AU` drops back to **`-2.50% ± 5.61%`** in bound core) |
+| **Strong-Field Black-Hole Throat (`WeaveForge v1.1.0`)** | `5.1962 r_g` (`Q_220 = 3.15`) | Bare `exp(2U)` (`+4.63%`) | **Bare `exp(2U)` FALSIFIED at `5.92σ` by LVK O4** $\to$ Episode 1 Gibbons Spool (`07_tnap_gibbons_spool`, `0` new knobs) **PASSES at `0.33σ`** (`+0.00%` shadow + GW echoes) |
 
 ---
 
@@ -46,7 +46,7 @@ Before ESA opens the 66-month **`Gaia Data Release 4`** catalog on **December 2,
 | **Symbolic Identities (`SymPy`)** | **Verified Algebraically** | Exact Bose–Einstein / McGaugh RAR interpolation bridge (`1/(1 - exp(-sqrt(y)))`), smooth 4D Euclidean catenoid waist curvature (`K_max = 24 / r_0^4 < infinity`), reciprocal two-boundary conserved double-slit current (`div j_fi = 0`), Gauss–Codazzi ADM/BSSNok constraints, and electromagnetic impedance identity (`alpha_EM = Z_0 / (2 R_K) = 1/137.035999`). |
 | **3D Variational PDE, BSSNok, Spin-2 GW, Fermion, Real `Gaia DR3` & `CAMB` Wind Tunnel** | **Verified Numerically (`110/110` Tests in `WeaveForge v1.1.0`)** | Unified 3D two-knot $1/r^2$ attraction, `< 1.35%` Matter–Antimatter Weak Equivalence, **5-channel causal spin-2 LIGO tensor waves ($h_+/h_\times$)**, **3D Finkelstein–Rubinstein $(-1)^{Q_H}$ spin-$1/2$ Pauli core repulsion vs. $\Delta\psi=\pi$ singlet pairing**, **20-field 3+1D ADM/BSSNok + Lichnerowicz strong-field GPU/CPU backreaction**, **unbiased `48^3` 3D Catenoid Kibble–Zurek quench + $5.0\sigma$ Weyl chiral baryogenesis**, **single-`H_0` 8-row `CAMB` + `BBN` + `S_8` + `LVK O4` + `AST` knob referee**, and **real `6,322`-pair ESA `Gaia DR3` dual-protocol (`v1`/`v2`) calibration** in [`WeaveForge v1.1.0`](https://github.com/dragula22/WeaveForge). |
 | **Simplified Toy Solvers (`NumPy` / `SciPy`)** | **1D / Radial Proxies Only** | 1D Split-Step Gross–Pitaevskii Bullet Cluster pass-through (`4,574 km/s`) vs. slow rebound (`14 km/s`), 1D BBN freeze-out ODE check, and `DESI DR2` background expansion quadrature. |
-| **Candid Wind-Tunnel Catches & Open Physics Seams (`v1.1.0`)** | **Open — Help Critique!** | **Caught openly by our own `WeaveForge v1.1.0` + CPU Red-Team audit:** (1) **Strong-Field Photon-Sphere No-Go & Gibbons Resolution:** Bare `exp(2U)` (`+4.63%` shadow) and even interior-only ($r < r_{\text{ph}}$) clamps fail spinning LVK O4 ringdown (`5.92σ`; empirical `2σ` shadow ceiling `<= +1.32%`), whereas zero-knob Gibbons projective saturation (`07_tnap_gibbons_spool.toml`, $R_H=2GM/c^2$) passes at `0.27σ` IMR / `0.33σ` LVK O4 (`+0.00%` shadow + Planck-spool echoes); (2) **Real `Gaia DR3` Calibration (`6,322` Pairs):** Missing RVs on faint M-dwarfs cause `+84.96%` unbound-flyby leakage in naive `Protocol v1`; hardened `Protocol v2` (`v_tilde <= 2.60` + inner triple calibration `f_hat = 0.308`) yields `+0.97% ± 9.48%` (`INCONCLUSIVE` at DR3 precision, `N_halo = 1`), awaiting `Gaia DR4` (`2.7x` sharper PMs); (3) **`CMB -> SPARC` Cross-Scale Seam:** Unscreened $\Omega_{\text{pleat}}=0.260$ double-counts in `NGC 3198` (`256 km/s`, `[WARN]` across `TNaP`, `AeST`, and `Superfluid DM`) unless post-BBN condensation + `L_scr ~ 0.25 Mpc` (`+1` knob) is derived from the action. |
+| **Candid Empirical Falsifications & Open Physics Seams (`Dec 2026`)** | **Falsified / Open — Logged Openly!** | **(1) Real `Gaia DR4` Wide Binaries (`Dec 3, 2026`):** `906,218` real `Gaia DR4` stars (`21,262` pairs; DR4's new 28M-binary NSS catalog caught `2,980` hidden triples, slashing `f_triple` from `30.8%` to `4.5%`) yield **`+1.45% ± 2.88%`** (`+0.5σ` GR) in the `7k–22k AU` bound core (`+3.57% ± 3.00%` full) — **strongly disfavoring TNaP & peer-reviewed `AeST` (`3.9σ–4.8σ`) and ruling out Simple MOND (`4.6σ–5.6σ`)**, while `Lambda-CDM` & locally screened models pass cleanly; **(2) Strong-Field LIGO `5.92σ` Catch:** Bare `exp(2U)` (`+4.63%` shadow) fails LVK O4 ringdown (`5.92σ`), resolved by zero-knob Gibbons spool (`07_tnap_gibbons_spool.toml`, `0.33σ` PASS, `+0.00%` shadow + echoes); **(3) `CMB -> SPARC` Cross-Scale Seam:** Unscreened $\Omega_{\text{pleat}}=0.260$ double-counts in `NGC 3198` (`[WARN]` across `TNaP`, `AeST`, and `Superfluid DM`) unless `L_scr ~ 0.25 Mpc` is derived from the action. |
 
 ---
 
